@@ -1,0 +1,13 @@
+.maincard{
+    height: 300px;
+    width: 350px;
+    border: 1px solid black;
+    margin-top: 5%;
+    margin-left: 15%;
+
+}
+.graphsection{
+    height: 100%;
+    width: 100%;
+    border: 1px solid black;
+}

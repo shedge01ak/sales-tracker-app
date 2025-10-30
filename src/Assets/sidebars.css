@@ -1,0 +1,225 @@
+  body {
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+}
+
+html {
+  height: -webkit-fill-available;
+}
+
+main {
+  height: 100vh;
+  height: -webkit-fill-available;
+  max-height: 100vh;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.dropdown-toggle { outline: 0; }
+
+.btn-toggle {
+  padding: .25rem .5rem;
+  font-weight: 600;
+  /* color: var(--bs-emphasis-color);
+  background-color: transparent;  */
+}
+.btn-toggle:hover,
+.btn-toggle:focus {
+  /* color: rgba(var(--bs-emphasis-color-rgb), .85); */
+  background-color: var(--bs-tertiary-bg);
+  /* color: blueviolet; */
+}
+
+.btn-toggle::after {
+  width: 1.25em;
+  line-height: 0;
+  content: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='rgba%280,0,0,.5%29' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M5 14l6-6-6-6'/%3e%3c/svg%3e");
+  transition: transform .35s ease;
+  transform-origin: .5em 50%;
+}
+
+[data-bs-theme="dark"] .btn-toggle::after {
+  content: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='rgba%28255,255,255,.5%29' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M5 14l6-6-6-6'/%3e%3c/svg%3e");
+}
+
+.btn-toggle[aria-expanded="true"] {
+  color: rgba(var(--bs-emphasis-color-rgb), .85);
+}
+.btn-toggle[aria-expanded="true"]::after {
+  transform: rotate(90deg);
+}
+
+.btn-toggle-nav a {
+   padding: .1875rem .5rem;
+  margin-top: .125rem;
+  margin-left: 1.25rem; 
+  
+}
+.btn-toggle-nav a:hover,
+.btn-toggle-nav a:focus {
+  background-color: var(--bs-tertiary-bg);
+  color: #0165e2 !important;
+  
+}
+
+.scrollarea {
+  overflow-y: auto;
+}
+.w100{
+  width:70px;
+}
+.w400{
+  width:256px;
+}
+.iconalignment{
+  list-style: none;
+  margin-bottom: 20px;
+  margin-left: -9px;
+}  
+.small-logo-sec{
+  margin-top: 30px;
+  margin-left: 24px;
+  margin-bottom: -44px;
+}
+.sub-menu{
+  padding: 0.65rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 0.82rem;
+  /* color: var(--menu-prime-color); */
+  font-weight: 300;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  letter-spacing: 1px;
+}
+.sub-menu::before{
+  position: absolute;
+  content: "\f28a";
+  font-family: bootstrap-icons !important;
+  opacity: 1;
+  font-size: 6px;
+  inset-inline-start: -4px;
+}
+.sub-menu-ul{
+  position: relative;
+  left: 0px;
+  top: 0px;
+  margin: 0px;
+  transform: translate3d(12px, 794.667px, 0px);
+  display: block;
+  box-sizing: border-box;
+}
+.li-class{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 20px;
+}
+.li-class:hover{
+  color:#0165e2 !important;
+}
+ .btn-toggle-nav li:hover, .btn-toggle-nav li a:hover{
+  color: #0165e2 !important;
+}
+.abc:hover .listiconimg{
+  background-color: #0165e2 !important;
+}
+.listiconimg{
+  background-color:black;
+  -webkit-mask: url("./listicon.svg") no-repeat center;
+  mask: url("./listicon.svg") no-repeat center;
+  height:10px;
+  width:10px;
+  display:inline-block
+}
+.listiconimg:hover{
+  background-color:#0165e2;
+}
+.btn-toggle[aria-expanded="true"]{
+  color: #0165e2;
+}
+.dropdown-item:hover{
+  color:#0165e2 !important;
+  background-color: #f2f5f5fe !important;
+}
+
+/* body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar {
+  width: 60px;
+  height: 100vh;
+  background-color: #fff;
+  color: grey;
+  transition: width 0.3s;
+  overflow: hidden;
+}
+
+.sidebar:hover {
+  width: 200px;
+}
+
+.sidebar-item {
+  position: relative; /* Ensure each item is positioned relative 
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar-item:hover {
+  background-color: #fff;
+  color: pink;
+}
+
+.icon {
+  font-size: 24px;
+  margin-right: 10px;
+}
+
+.label {
+  display: none;
+  font-size: 18px;
+}
+
+.sidebar:hover .label {
+  display: inline;
+}
+
+.submenu {
+  position: absolute;
+  top: calc(100% + 5px); /* Position submenu below the parent item 
+  left: 0;
+  background-color: #fff;
+  padding: 10px;
+  display: none;
+  flex-direction: column;
+  width: 100%;
+}
+
+.sidebar-item:hover .submenu {
+  display: flex;
+}
+
+.submenu-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: color 0.3s;
+  color: grey;
+}
+
+.submenu-item:hover {
+  color: pink;
+}
+
+.submenu-icon {
+  margin-right: 10px;
+  font-size: 10px;
+} */
